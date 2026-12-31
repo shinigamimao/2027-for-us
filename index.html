@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#090d20">
+<meta name="description" content="A 2026 memory archive and a New Year wish for 2027.">
+<title>Happy New Year, Sweetheart — 2027</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="fireworks" aria-hidden="true"></canvas>
+
+<section class="gate" id="gate">
+  <div class="gate-stars" aria-hidden="true"></div>
+  <div class="gate-card">
+    <div class="gate-seal">R <span>♡</span> P</div>
+    <p class="eyebrow">A tiny question before your surprise</p>
+    <h1>কে বলছিলেন?</h1>
+    <p class="gate-copy">You know the answer, sweetheart.<br>Some names are meant to be remembered. ♡</p>
+    <form id="unlockForm">
+      <label for="answer">THE SECRET ANSWER</label>
+      <input id="answer" type="password" autocomplete="off" placeholder="Type your answer…" required>
+      <button class="gold-button" type="submit">Unlock our little universe <span>→</span></button>
+      <p id="gateError" class="gate-error" aria-live="polite"></p>
+    </form>
+    <p class="gate-foot">A small lock for a very big love.</p>
+  </div>
+</section>
+
+<div id="universe" class="universe hidden">
+<header class="nav">
+  <a class="brand" href="#home">R <span>♡</span> P</a>
+  <div class="nav-note">A LITTLE TIME CAPSULE · 2027</div>
+  <button class="sound" id="musicBtn" type="button">♫ <span>Play our music</span></button>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="hero-inner">
+    <p class="eyebrow">01 JANUARY 2027 · FOR MY FAVOURITE PERSON</p>
+    <h1>HAPPY NEW YEAR<br><em>SWEETHEART,</em></h1>
+    <div class="new-year-message">
+      <p>WISHING YOU A YEAR FILLED WITH HAPPINESS AND CONTENTMENT AND JOY,</p>
+      <p>THANKS FOR ALL THE MEMORIES YOU GAVE ME,</p>
+      <p>HERE'S TO HOPING FOR ANOTHER YEAR OF LOVE AND HAPPINESS,</p>
+      <p>LOVE YOU SWEETHEART,</p>
+    </div>
+    <p class="gift-intro">To wish you happy new year here's a little something I made to appreciate the last year.</p>
+    <p class="aside">(ototao time waste hoi nai and ami ekhoni porte boshbo chill)</p>
+    <a class="scroll-cue" href="#archive"><span>↓</span> OPEN YOUR 2026 MEMORY ARCHIVE</a>
+  </div>
+  <div class="hero-orbit" aria-hidden="true"><span>2027</span><i>✧</i><b>∞</b></div>
+  <div class="hero-bottom-note">A YEAR, A THOUSAND LITTLE US</div>
+</section>
+
+<section class="archive" id="archive">
+  <div class="section-heading">
+    <p class="eyebrow">TWELVE MONTHS · TWELVE LITTLE FLAMES</p>
+    <h2>Our year, one <em>fanush</em> at a time.</h2>
+    <p>Tap each lantern to open the month. Every flame has a memory tucked inside it.</p>
+  </div>
+  <div class="lantern-field" id="lanternField"></div>
+  <p class="archive-hint">Open them in order, or follow whichever memory calls you first. ♡</p>
+</section>
+
+<section class="keepsakes">
+ <div class="section-heading">
+  <p class="eyebrow">THE THINGS THAT ARE ONLY OURS</p>
+  <h2>Our little <em>inside jokes.</em></h2>
+  <p>Some memories don't need a date or a photograph. They live in the tiny things we keep repeating.</p>
+ </div>
+ <div class="keepsake-grid">
+  <article><span>01 · OUR SIGNAL</span><h3>Hamim Syndicate</h3><p>Our shared group, our little online-status radar. The only way to know if both of us were online.</p></article>
+  <article><span>02 · THE BACKUP PLAN</span><h3>Nokia minutes</h3><p>I still buy minutes every month. Just in case we ever need to talk like that again.</p></article>
+  <article><span>03 · OUR ROUTINE</span><h3>Sunday · Tuesday · Thursday</h3><p>Waiting in front of Vumi Office or under Utpal Sir's building, just to get our time together.</p></article>
+  <article><span>04 · HOW FAR WE'VE COME</span><h3>One whispered call</h3><p>From whispering all night in case I got caught to talking every night. Look at us now.</p></article>
+  <article><span>05 · THE LIGHTHOUSE MENU</span><h3>“Unavailable.” 😆</h3><p>Every item we asked for was unavailable. Somehow, the date was still perfect.</p></article>
+  <article><span>06 · THE THREE-DAY RULE</span><h3>We never say goodbye</h3><p>January tried to make us stop talking. We made it three days. That says enough.</p></article>
+ </div>
+</section>
+
+<section class="photo-album">
+  <div class="section-heading">
+    <p class="eyebrow">REAL PHOTOGRAPHS · REAL US</p>
+    <h2>A little album of <em>together.</em></h2>
+    <p>No stock pictures, no generated pictures. Just moments from our own camera rolls and the anniversary gift archive.</p>
+  </div>
+  <div class="album-grid" id="albumGrid"></div>
+</section>
+
+<section class="moving-memory">
+  <div class="video-copy">
+    <p class="eyebrow">A MOVING MEMORY FROM OUR ANNIVERSARY ARCHIVE</p>
+    <h2>Some moments deserve<br><em>to move.</em></h2>
+    <p>I kept this little video from the website I made for you before. Another piece of our own archive.</p>
+  </div>
+  <video controls playsinline preload="metadata" poster="media/photos/05-proposal-day.jpeg">
+    <source src="media/videos/proposal-day.mp4" type="video/mp4">
+    Your browser does not support this video.
+  </video>
+</section>
+
+<section class="letter-section">
+ <div class="letter-card">
+  <p class="eyebrow">A NOTE BEFORE WE STEP INTO 2027</p>
+  <h2>My favourite part<br>of every year is <em>you.</em></h2>
+  <p>From not being able to stay away for three days to learning how to love each other across cities, we have come so far. We've had our misunderstandings, our long nights, our secret signals, our silly dates, and our beautiful reunions.</p>
+  <p>Thank you for every memory you gave me in 2026. I hope 2027 gives us even more reasons to laugh, more places to go, more photographs to take, and more ordinary days that become special simply because we're together.</p>
+  <p>May Allah keep you happy, safe, and content. I love you, sweetheart.</p>
+  <div class="sign">Forever your Raad <span>♡</span></div>
+ </div>
+</section>
+
+<section class="finale">
+ <div class="firework-mark">✧</div>
+ <p class="eyebrow">THE NEXT CHAPTER · 2027</p>
+ <h2>Here's to another year<br>of <em>us.</em></h2>
+ <p class="final-line">2026 was beautiful because it had you.<br>Let's make 2027 ours, too.</p>
+ <a href="#home" class="back-top">BACK TO OUR LITTLE UNIVERSE ↑</a>
+</section>
+</main>
+<footer>MADE WITH LOVE · EVERY PHOTOGRAPH IS OURS · 2027</footer>
+</div>
+
+<div class="modal" id="memoryModal" aria-hidden="true">
+ <div class="modal-backdrop" data-close></div>
+ <article class="memory-card" role="dialog" aria-modal="true" aria-labelledby="memoryTitle">
+  <button class="close" data-close aria-label="Close memory">×</button>
+  <div class="memory-top"><span id="memoryNumber">01 / 12</span><span>OUR 2026 ARCHIVE</span></div>
+  <p class="eyebrow" id="memorySubtitle"></p>
+  <h2 id="memoryTitle"></h2>
+  <div id="memoryParagraphs" class="memory-paragraphs"></div>
+  <div id="memoryPhotos" class="memory-photos"></div>
+  <div class="modal-controls"><button id="prevMonth" type="button">← PREVIOUS</button><button id="nextMonth" type="button">NEXT MONTH →</button></div>
+ </article>
+</div>
+
+<audio id="ourMusic" src="media/music/ik-lamha.mp3" preload="none" loop></audio>
+<script src="script.js"></script>
+</body></html>
